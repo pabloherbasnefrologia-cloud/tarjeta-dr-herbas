@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@theme{--color-bosque:#072614;--color-bosque2:#0B331D;--color-oro:#D4AF37;--color-oro2:#E2C275;--color-marfil:#F5F5F0;--font-serif:"Cormorant Garamond",Georgia,serif;--font-sans:Lato,system-ui,sans-serif;}
+body{background:#072614;color:#F5F5F0;font-family:var(--font-sans)}
+@media print{body{background:#fff;color:#000}.no-print{display:none!important}}
+.print-area{display:none}
+@page{margin:14mm}
+@media print{#root{display:none!important}.print-area{display:block!important;background:#fff;color:#000}}
